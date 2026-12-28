@@ -1209,6 +1209,12 @@ body.a11y-contrast * { border-color: #ffe27a !important; }
 .feat-card:hover .feat-link span { display: inline-block; transform: translateX(4px); }
 .feat-link span { transition: transform .25s; }
 
+@media (min-width: 961px) {
+  .feat-card.feat-wide { grid-column: 1 / -1; flex-direction: row; }
+  .feat-card.feat-wide .feat-cover { width: 58%; flex: none; }
+  .feat-card.feat-wide .feat-body { justify-content: center; }
+}
+
 /* ===== Other work (home) ===== */
 .other-hdr {
   max-width: var(--max);
@@ -1415,6 +1421,18 @@ body.a11y-contrast * { border-color: #ffe27a !important; }
   border-top: 1px solid var(--rule);
 }
 .cs-figure .placeholder.media { border-radius: 0; border-width: 0; }
+.cs-clips {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.cs-figure video { display: block; width: 100%; height: auto; background: #f7f7f7; }
+.cs-note {
+  margin-top: 1rem;
+  font-size: 0.8rem !important;
+  color: var(--mid);
+}
 .cs-pager {
   max-width: var(--max);
   margin: 0 auto;
@@ -1455,6 +1473,7 @@ body.a11y-contrast * { border-color: #ffe27a !important; }
   .feat-grid,
   .other-list,
   .cs-figs { grid-template-columns: 1fr; }
+  .cs-clips { grid-template-columns: 1fr; max-width: 360px; margin-left: auto; margin-right: auto; }
   .cs-section-inner { grid-template-columns: 1fr; gap: 1.25rem; }
   .cs-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cs-meta > div:nth-child(3) { border-left: none; }

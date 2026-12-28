@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CoreMap: Class Planning and Private Injury Check-ins for Pilates Studios · Wiam Salih</title>
+  <meta name="description" content="An iPhone app that helps Pilates instructors plan classes and lets clients flag an injury privately before class, so every exercise can be adapted without anyone being singled out." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&family=Figtree:wght@300;400;500;600&family=Martian+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/site.css" />
+</head>
+<body>
+  <script src="../assets/a11y-early.js"></script>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <nav id="nav" aria-label="Primary">
+    <div class="nav-inner">
+      <a class="nav-logo" href="../index.html">Wiam Salih</a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#work" aria-current="page">Work</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+        <a class="nav-cta" href="../resume.pdf" target="_blank" rel="noopener">Resume<span class="visually-hidden"> (PDF, opens in a new tab)</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <header class="cs-head">
+      <div class="cs-head-inner">
+        <a class="cs-back" href="../index.html#work"><span aria-hidden="true">←</span> All work</a>
+        <p class="cs-eyebrow">Case study 01 · Founder</p>
+        <h1 class="cs-title">CoreMap<span class="cs-title-sub">Class Planning and Private Injury Check-ins for Pilates Studios</span></h1>
+        <p class="cs-lede">An iPhone app that helps Pilates instructors plan classes, and lets clients flag an injury privately before class. The instructor sees who needs a modification for every exercise, and no one has to speak up in front of the room.</p>
+        <dl class="cs-meta">
+          <div><dt>Role</dt><dd>Founder · product, design and engineering</dd></div>
+          <div><dt>Stack</dt><dd>React Native (Expo) · TypeScript · Next.js · Firebase · Mindbody API · Gemini</dd></div>
+          <div><dt>Status</dt><dd>Working iPhone app in testing · Pitching founding studios</dd></div>
+        </dl>
+      </div>
+    </header>
+
+    <section class="cs-section" aria-labelledby="problem">
+      <div class="cs-section-inner reveal">
+        <div class="cs-label"><span class="s-num">01</span><h2 id="problem">Problem</h2></div>
+        <div class="cs-content">
+            <p>Most Pilates classes handle injuries with one question at the start: “Does anyone have any injuries? Just flag me.” In a room of strangers, many clients would rather say nothing. I have injuries myself, and I’ve skipped telling an instructor because I was too intimidated to say it out loud.</p>
+            <p>A client who stays quiet gets no modification, and the instructor has no way of knowing. That risk grows as classes fill with drop-ins and first-timers the instructor has never met.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section" aria-labelledby="users">
+      <div class="cs-section-inner reveal">
+        <div class="cs-label"><span class="s-num">02</span><h2 id="users">Users</h2></div>
+        <div class="cs-content">
+            <ul>
+              <li><span><strong>Clients</strong> with an injury, a pregnancy or a disability, who want a safe class without being singled out.</span></li>
+              <li><span><strong>Instructors</strong> who plan classes and need to know, before class starts, which exercises to adapt and for whom.</span></li>
+              <li><span><strong>Studio owners</strong> who carry the risk when a client is hurt, and already run bookings through platforms like Mindbody.</span></li>
+            </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section" aria-labelledby="role">
+      <div class="cs-section-inner reveal">
+        <div class="cs-label"><span class="s-num">03</span><h2 id="role">My role</h2></div>
+        <div class="cs-content">
+            <p>I took CoreMap from an idea to a working iPhone app on my own: competitive research, product decisions, interface design, the mobile app, the backend and its tests. I also wrote the pitch deck I’m using to find founding studios.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section" aria-labelledby="process">
+      <div class="cs-section-inner reveal">
+        <div class="cs-label"><span class="s-num">04</span><h2 id="process">Process</h2></div>
+        <div class="cs-content">
+            <h3>Competitive research</h3>
+            <p>I reviewed six existing Pilates tools, including class planners, AI programming apps and safety guides. They help instructors plan, but none gives clients a private way to tell the instructor about an injury before class. That gap became the core of the product.</p>
+            <h3>From a planner to a platform</h3>
+            <p>My first version was an AI class planner with modifications for wrist, knee, pregnancy and mobility needs. Planning alone was easy to copy, so I added private check-ins and connected the two: a client’s flag changes how the instructor’s plan is shown for that class.</p>
+            <h3>Fitting how studios already work</h3>
+            <p>People drop into class and grab any open mat, so I designed around the booking, not the mat. A QR code on the studio wall opens the check-in, and flags are matched to the class roster in Mindbody, including ClassPass bookings that sync into it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section" aria-labelledby="decisions">
+      <div class="cs-section-inner reveal">
+        <div class="cs-label"><span class="s-num">05</span><h2 id="decisions">Key design decisions</h2></div>
+        <div class="cs-content">
+            <div class="cs-decision"><h3>Let the client choose how it’s handled</h3><p>Clients pick “Don’t single me out,” where the instructor offers options to the whole class without seeing their name, or “Find me quietly before class” for a private word.</p></div>
+            <div class="cs-decision"><h3>Private by design</h3><p>Only the instructor of that class sees a flag, and flags are deleted two hours after class ends. The database can’t be read from a browser at all: every request goes through the server, which checks who is asking.</p></div>
+            <div class="cs-decision"><h3>Check every exercise against tonight’s flags</h3><p>Each exercise in the plan is marked as fine, needing a modification, or having no guidance yet, with suggested swaps that work the same muscles. When nothing safe matches, the app says “check first” rather than guessing.</p></div>
+            <div class="cs-decision"><h3>Show sources, not just answers</h3><p>The exercise library lists a source and a reviewer for each exercise, and the app states plainly that it helps instructors plan and isn’t medical advice. AI explanations run on the server and never see who flagged what.</p></div>
+            <div class="cs-decision"><h3>Clients need only their camera</h3><p>Instructors use the app. Clients scan the studio’s code and check in from any phone, so no one has to download anything before their first class.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section" aria-labelledby="final">
+      <div class="cs-section-inner reveal">
+        <div class="cs-label"><span class="s-num">06</span><h2 id="final">Final design</h2></div>
+        <div class="cs-content wide">
+            <div class="cs-clips">
+              <figure class="cs-figure">
+                <video src="../images/coremap/client-flag.mp4" poster="../images/coremap/client-flag-poster.jpg" width="480" height="982" controls muted loop playsinline preload="none" aria-label="Screen recording: a client picks a class, selects wrist and knee issues, types that her wrist hurts under pressure, chooses Don’t single me out, and sends it privately."></video>
+                <figcaption>A client checks in privately in under a minute.</figcaption>
+              </figure>
+              <figure class="cs-figure">
+                <video src="../images/coremap/instructor-plan.mp4" poster="../images/coremap/instructor-plan-poster.jpg" width="480" height="982" controls muted loop playsinline preload="none" aria-label="Screen recording: an instructor opens a class, drafts an advanced 50-minute plan, scrolls through warm-up, main work, cool-down and muscle coverage, and attaches it to the class."></video>
+                <figcaption>An instructor drafts and attaches a 50-minute plan.</figcaption>
+              </figure>
+              <figure class="cs-figure">
+                <video src="../images/coremap/library.mp4" poster="../images/coremap/library-poster.jpg" width="480" height="982" controls muted loop playsinline preload="none" aria-label="Screen recording: scrolling the exercise library, with each exercise’s level and review status."></video>
+                <figcaption>The exercise library, with each exercise’s level and review status.</figcaption>
+              </figure>
+            </div>
+            <div class="cs-figs">
+              <figure class="cs-figure">
+                <img src="../images/coremap/check-in.jpg" width="1600" height="900" loading="lazy" alt="Two client screens: Tell your instructor, privately, with a list of tonight’s classes; and the check-in form with a note about a sore wrist and the options Don’t single me out and Find me quietly before class." />
+                <figcaption>Check-in: pick the class, say what’s going on, choose how it’s handled.</figcaption>
+              </figure>
+              <figure class="cs-figure">
+                <img src="../images/coremap/sent.jpg" width="1600" height="900" loading="lazy" alt="Two screens: Sent privately, confirming the client’s name wasn’t shared and the flag is deleted after class; and the CoreMap welcome screen with I’m taking a class and I’m an instructor." />
+                <figcaption>Confirmation, and the welcome screen for clients and instructors.</figcaption>
+              </figure>
+              <figure class="cs-figure">
+                <img src="../images/coremap/flags.jpg" width="1600" height="900" loading="lazy" alt="Two instructor screens: Today, listing upcoming classes with their flag counts; and a class with 2 private flags, where tonight’s plan marks exercises with Modify and lists knee and pregnancy options." />
+                <figcaption>Instructor view: flag counts per class, and every exercise checked against them.</figcaption>
+              </figure>
+              <figure class="cs-figure">
+                <img src="../images/coremap/plan-library.jpg" width="1600" height="900" loading="lazy" alt="Two instructor screens: a saved plan’s muscle coverage bars by muscle group; and the exercise library filtered by level, each exercise marked Beginner or Intermediate and Not yet reviewed." />
+                <figcaption>Muscle coverage for a plan, and the exercise library.</figcaption>
+              </figure>
+            </div>
+            <p class="cs-note">Shown with demo data. Exercise modifications in the demo library are placeholders for testing, not real guidance.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section" aria-labelledby="outcome">
+      <div class="cs-section-inner reveal">
+        <div class="cs-label"><span class="s-num">07</span><h2 id="outcome">Outcome and next steps</h2></div>
+        <div class="cs-content">
+            <p>CoreMap runs as a working iPhone app with a Next.js backend on Firebase, a Mindbody roster connection and 90+ automated checks covering the API, the planner and the booking integration.</p>
+            <p>The core features are set. Next, I’m pitching studios to become founding partners: a pilot in real classes, with their commitment funding the App Store launch. The interface will keep improving along the way, with a focus on making every feature more accessible.</p>
+        </div>
+      </div>
+    </section>
+
+    <nav class="cs-pager" aria-label="More case studies">
+      <a href="../index.html#work"><span class="pg-label">← Back</span><span class="pg-title">All work</span></a><a href="bridge.html"><span class="pg-label">Next →</span><span class="pg-title">Bridge</span></a>
+    </nav>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-copy">© 2026 Wiam Salih</div>
+      <div class="footer-links">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#work">Work</a>
+        <a href="../resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="../index.html#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/site.js"></script>
+</body>
+</html>
